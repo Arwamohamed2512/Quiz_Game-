@@ -1,0 +1,13 @@
+# Maven build output
+target/
+
+# IDE and local tool files
+.vscode/
+.idea/
+*.iml
+.github/modernize/
+
+# OS and logs
+.DS_Store
+Thumbs.db
+*.log
